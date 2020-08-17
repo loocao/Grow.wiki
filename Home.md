@@ -1,1 +1,1 @@
-123
+https://github.com/electerm/electerm/releases/download/v1.4.4/electerm-1.4.4-mac.dmg
