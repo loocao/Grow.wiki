@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/cloudlang/IDEA-agent/master/JetBrains-agent-2020.2.zip
+https://github.com/electerm/electerm/releases/download/v1.5.7/electerm-1.5.7-mac.dmg
