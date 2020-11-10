@@ -1,1 +1,1 @@
-https://github.com/electerm/electerm/releases/download/v1.5.15/electerm-1.5.15-mac.dmg
+https://github.com/visualfc/liteide/releases/download/x37.3/liteidex37.3.macos-qt5.14.2.zip
