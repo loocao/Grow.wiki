@@ -1,1 +1,1 @@
-https://github.com/visualfc/liteide/releases/download/x37.3/liteidex37.3.macos-qt5.14.2.zip
+https://github.com/keeweb/keeweb/releases/download/v1.15.7/KeeWeb-1.15.7.linux.x64.deb
