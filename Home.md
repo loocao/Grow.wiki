@@ -1,1 +1,1 @@
-https://udomain.dl.sourceforge.net/project/p7zip/p7zip/16.02/p7zip_16.02_src_all.tar.bz2
+https://github.com/electerm/electerm/releases/download/v1.7.10/electerm-1.7.10-win-x64.tar.gz
