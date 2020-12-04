@@ -1,1 +1,1 @@
-https://github.com/electerm/electerm/releases/download/v1.7.10/electerm-1.7.10-win-x64.tar.gz
+https://github.com/electerm/electerm/releases/download/1.10.0/electerm-1.10.0-win-x64.tar.gz
