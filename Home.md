@@ -1,1 +1,1 @@
-https://github.com/electerm/electerm/releases/download/1.10.0/electerm-1.10.0-mac.dmg
+https://github.com/electerm/electerm/releases/download/v1.10.9/electerm-1.10.9-mac.dmg
