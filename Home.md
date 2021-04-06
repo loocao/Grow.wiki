@@ -1,1 +1,1 @@
-https://github.com/electerm/electerm/releases/download/v1.10.9/electerm-1.10.9-mac.dmg
+https://github.com/leanote/desktop-app/releases/download/v2.7.0/leanote-desktop-windows-x64-v2.7.0.zip
